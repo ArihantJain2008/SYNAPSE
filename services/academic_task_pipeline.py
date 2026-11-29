@@ -208,12 +208,27 @@ class AcademicTaskPipeline:
 
         This method intentionally does not create database tasks.
         """
-
-        processed_report = (
-            self.processing_service.process_recent_messages(
-                max_results=max_results
+        try:
+            processed_report = (
+                self.processing_service.process_recent_messages(
+                    max_results=max_results
+                )
             )
-        )
+        except Exception as exc:
+            return {
+                "mode": "preview",
+                "read_only": True,
+                "task_creation_enabled": False,
+                "gmail_modification_enabled": False,
+                "filesystem_modification_enabled": False,
+                "submission_enabled": False,
+                "total_messages": 0,
+                "results": [],
+                "error": (
+                    "Gmail processing failed: "
+                    f"{type(exc).__name__}"
+                ),
+            }
 
         existing_tasks = self.task_service.list_tasks()
 

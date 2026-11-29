@@ -416,3 +416,25 @@ def test_unhashable_confidence_is_rejected_safely():
     assert result["review_required"] is True
     assert result["mapping_status"] is None
     
+
+def test_processing_service_failure_returns_controlled_error():
+    class FailingProcessingService:
+        def process_recent_messages(self, max_results=10):
+            raise RuntimeError("Gmail processing failed")
+
+    pipeline, _ = build_pipeline(messages=[])
+
+    pipeline.processing_service = FailingProcessingService()
+
+    report = pipeline.preview_recent_messages()
+
+    assert report["mode"] == "preview"
+    assert report["read_only"] is True
+    assert report["task_creation_enabled"] is False
+    assert report["gmail_modification_enabled"] is False
+    assert report["filesystem_modification_enabled"] is False
+    assert report["submission_enabled"] is False
+
+    assert report["error"] is not None
+    assert report["total_messages"] == 0
+    assert report["results"] == []
