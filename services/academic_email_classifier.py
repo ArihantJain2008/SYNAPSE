@@ -65,25 +65,50 @@ RULES = {
         "weak": ("college office", "administration", "registration",
                  "student portal", "swayam certificate")
     },
-    "academic_opportunity": {
+        "academic_opportunity": {
         "strong": (
             "research conference", "undergraduate research",
             "psychologist competition", "student competition",
             "academic conference", "call for papers",
-            "workshop registration"
+            "workshop registration",
+            "internship opportunities",
+            "internship opportunity",
+            "internship application",
+            "guest lecture registration",
+            "guest lecture",
+            "guest lectures",
+            "register for",
+            "registration open",
+            "register now"
         ),
-        "weak": ("competition", "conference", "workshop",
-                 "hackathon", "seminar", "symposium")
+        "weak": (
+            "competition", "conference", "workshop",
+            "hackathon", "seminar", "symposium",
+            "internship", "guest lecture",
+            "guest lecturer", "student event",
+            "student festival"
+        )
     },
-    "course_update": {
+
+        "course_update": {
         "strong": (
             "course completed", "course completion",
-            "course is ready", "ready:", "course enrollment",
-            "course enrolled", "learning path"
+            "course is ready", "ready:",
+            "course enrollment", "course enrolled",
+            "learning path",
+            "new courses",
+            "courses available",
+            "share your interest in new courses",
+            "what would you like to learn next"
         ),
-        "weak": ("course update", "course progress", "back-end development",
-                 "online course", "course available")
+        "weak": (
+            "course update", "course progress",
+            "back-end development", "online course",
+            "course available", "nptel courses",
+            "learning opportunity"
+        )
     },
+    
     "promotional": {
         "strong": (
             "limited time offer", "special offer",

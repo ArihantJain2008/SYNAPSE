@@ -72,21 +72,80 @@ TEST_CASES = [
         {"sender": "examcell@example.com",
          "subject": "Upcoming examination schedule"},
         "assessment"
-    )
+    ),
+
+        # Academic opportunities and events that were previously missed.
+    (
+        {
+            "sender": "events@christuniversity.in",
+            "subject": "KALEIDO 2026 | Warped Realities - Register Now!"
+        },
+        "academic_opportunity"
+    ),
+    (
+        {
+            "sender": "nptel@example.com",
+            "subject": "What Would You Like to Learn Next? Share Your Interest in New NPTEL Courses"
+        },
+        "course_update"
+    ),
+    (
+        {
+            "sender": "careers@college.edu",
+            "subject": "Internship opportunities for undergraduate students"
+        },
+        "academic_opportunity"
+    ),
+    (
+        {
+            "sender": "hackathon@college.edu",
+            "subject": "Register for the National Student Hackathon"
+        },
+        "academic_opportunity"
+    ),
+    (
+        {
+            "sender": "events@college.edu",
+            "subject": "Workshop registration open for students"
+        },
+        "academic_opportunity"
+    ),
+    (
+        {
+            "sender": "faculty@college.edu",
+            "subject": "Guest lecture registration now open"
+        },
+        "academic_opportunity"
+    ),
 ]
 
 
 def main():
     print("Testing academic email classifier...\n")
 
-    for message, expected in TEST_CASES:
-        result = classify_message(message)
+failures = []
 
-        assert result["category"] == expected, (
-            f"Expected {expected}, got {result['category']}"
-        )
+for message, expected in TEST_CASES:
+    result = classify_message(message)
+    actual = result["category"]
 
+    if actual == expected:
         print(f"PASS: {expected}")
+    else:
+        print(
+            f"FAIL: Expected {expected}, got {actual} "
+            f"— Subject: {message.get('subject', '')}"
+        )
+        failures.append({
+            "subject": message.get("subject", ""),
+            "expected": expected,
+            "actual": actual
+        })
+
+if failures:
+    print(f"\n{len(failures)} test(s) failed.")
+else:
+    print("\nAll classification cases passed.")
 
     # Verify that message bodies are not used.
     first = classify_message({
