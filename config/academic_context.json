@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "current_context": {
+    "academic_year": "2ND YEAR",
+    "semester": "SEM 4",
+    "effective_from": "2026-12-01"
+  },
+  "semester_subjects": {
+    "2ND YEAR": {
+      "SEM 4": []
+    }
+  },
+  "task_overrides": {},
+  "settings": {
+    "allow_automatic_context": false,
+    "allow_fuzzy_subject_matching": false,
+    "require_confirmation_for_uncertain_context": true
+  }
+}
