@@ -1,0 +1,70 @@
+{
+  "generated_at": "2026-11-28T21:25:01.329426+05:30",
+  "mode": "read_only_vision_dry_run",
+  "messages_requested": 3,
+  "total_messages": 3,
+  "body_counts": {
+    "skipped_promotional": 2,
+    "skipped_uncategorized": 1
+  },
+  "vision_counts": {},
+  "messages": [
+    {
+      "index": 1,
+      "category": "promotional",
+      "confidence": 0.65,
+      "body_status": "skipped_promotional",
+      "body_format": null,
+      "body_length": 0,
+      "body_truncated": false,
+      "review_required": true,
+      "images_detected": false,
+      "image_count": 0,
+      "images_selected": null,
+      "images_skipped": null,
+      "vision_status": "not_attempted",
+      "image_selection": [],
+      "vision_results": [],
+      "retrieval_error": false,
+      "vision_error": false
+    },
+    {
+      "index": 2,
+      "category": "promotional",
+      "confidence": 0.65,
+      "body_status": "skipped_promotional",
+      "body_format": null,
+      "body_length": 0,
+      "body_truncated": false,
+      "review_required": true,
+      "images_detected": false,
+      "image_count": 0,
+      "images_selected": null,
+      "images_skipped": null,
+      "vision_status": "not_attempted",
+      "image_selection": [],
+      "vision_results": [],
+      "retrieval_error": false,
+      "vision_error": false
+    },
+    {
+      "index": 3,
+      "category": "other",
+      "confidence": 0.0,
+      "body_status": "skipped_uncategorized",
+      "body_format": null,
+      "body_length": 0,
+      "body_truncated": false,
+      "review_required": true,
+      "images_detected": false,
+      "image_count": 0,
+      "images_selected": null,
+      "images_skipped": null,
+      "vision_status": "not_attempted",
+      "image_selection": [],
+      "vision_results": [],
+      "retrieval_error": false,
+      "vision_error": false
+    }
+  ]
+}

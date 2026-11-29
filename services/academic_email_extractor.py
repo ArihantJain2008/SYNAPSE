@@ -456,7 +456,68 @@ def _apply_semantic_safeguards(data):
 
             filtered_dates.append(item)
 
-        data["important_dates"] = filtered_dates
+        # Deduplicate only generic or equivalent labels for the same date.
+        # Different meaningful events on the same date must be preserved.
+        generic_labels = {
+            "date",
+            "the date",
+            "event date",
+            "important date",
+            "date mentioned",
+            "submission date",
+            "deadline",
+            "submission deadline",
+        }
+
+        deduplicated_dates = []
+
+        for item in filtered_dates:
+            normalized_date = _normalise_evidence(item["date_text"])
+            current_label = _normalise_evidence(item["label"])
+
+            duplicate_index = None
+
+            for index, existing in enumerate(deduplicated_dates):
+                existing_date = _normalise_evidence(existing["date_text"])
+                existing_label = _normalise_evidence(existing["label"])
+
+                if normalized_date != existing_date:
+                    continue
+
+                labels_equivalent = current_label == existing_label
+                current_is_generic = current_label in generic_labels
+                existing_is_generic = existing_label in generic_labels
+
+                # Duplicate only when labels are equivalent or one is generic.
+                if labels_equivalent or current_is_generic or existing_is_generic:
+                    duplicate_index = index
+                    break
+
+            if duplicate_index is None:
+                deduplicated_dates.append(item)
+                continue
+
+            existing = deduplicated_dates[duplicate_index]
+            existing_label = _normalise_evidence(existing["label"])
+
+            # Prefer a specific event label over a generic label.
+            existing_is_generic = existing_label in generic_labels
+            current_is_generic = current_label in generic_labels
+
+            if existing_is_generic and not current_is_generic:
+                deduplicated_dates[duplicate_index] = item
+                continue
+
+            # If both labels are generic, prefer an explicit deadline label.
+            if (
+                existing_is_generic
+                and current_is_generic
+                and "deadline" in current_label
+                and "deadline" not in existing_label
+            ):
+                deduplicated_dates[duplicate_index] = item
+
+        data["important_dates"] = deduplicated_dates
 
 
 def _normalise_evidence(value):

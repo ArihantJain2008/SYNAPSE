@@ -7,18 +7,36 @@ from services.gmail_auth import get_gmail_service
 
 
 class _HTMLTextExtractor(HTMLParser):
+    BLOCK_TAGS = {
+        "html", "body", "div", "p", "br", "tr", "td", "th",
+        "table", "li", "ul", "ol", "h1", "h2", "h3", "h4",
+        "h5", "h6", "section", "article", "header", "footer"
+    }
+
     def __init__(self):
         super().__init__(convert_charrefs=True)
         self.parts = []
         self.skip_depth = 0
 
     def handle_starttag(self, tag, attrs):
-        if tag.lower() in ("script", "style"):
+        tag = tag.lower()
+
+        if tag in ("script", "style", "head"):
             self.skip_depth += 1
+            return
+
+        if not self.skip_depth and tag in self.BLOCK_TAGS:
+            self.parts.append("\n")
 
     def handle_endtag(self, tag):
-        if tag.lower() in ("script", "style") and self.skip_depth:
+        tag = tag.lower()
+
+        if tag in ("script", "style", "head") and self.skip_depth:
             self.skip_depth -= 1
+            return
+
+        if not self.skip_depth and tag in self.BLOCK_TAGS:
+            self.parts.append("\n")
 
     def handle_data(self, data):
         if not self.skip_depth:
@@ -27,9 +45,10 @@ class _HTMLTextExtractor(HTMLParser):
                 self.parts.append(text)
 
     def get_text(self):
-        return "\n".join(self.parts)
-
-
+        text = "".join(self.parts)
+        text = re.sub(r"[ \t]+", " ", text)
+        text = re.sub(r"\n[ \t]*\n+", "\n\n", text)
+        return text.strip()
 def _decode_part(part):
     data = part.get("body", {}).get("data")
 
@@ -128,18 +147,24 @@ class GmailContentReader:
 
         plain_parts, html_parts, parts_read = _collect_text_parts(payload)
 
-        if plain_parts:
-            body = "\n\n".join(plain_parts)
+        plain_body = "\n\n".join(plain_parts).strip()
+        html_body = "\n\n".join(
+            _html_to_text(part) for part in html_parts
+        ).strip()
+
+        # Prefer whichever representation contains more useful text.
+        if html_body and len(html_body) > len(plain_body) * 1.25:
+            body = html_body
+            body_format = "html"
+        elif plain_body:
+            body = plain_body
             body_format = "plain"
-        elif html_parts:
-            body = "\n\n".join(
-                _html_to_text(part) for part in html_parts
-            )
+        elif html_body:
+            body = html_body
             body_format = "html"
         else:
             body = ""
             body_format = "empty"
-
         body = re.sub(r"\n[ \t]*\n(?:[ \t]*\n)+", "\n\n", body).strip()
 
         truncated = len(body) > max_chars
@@ -152,3 +177,4 @@ class GmailContentReader:
             "original_length": len(body),
             "parts_read": parts_read
         }
+

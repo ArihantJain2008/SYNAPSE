@@ -1,0 +1,128 @@
+{
+  "generated_at": "2026-11-20T19:16:25.612537",
+  "mode": "DRY_RUN_READ_ONLY",
+  "database_writes": false,
+  "task_creation": false,
+  "email_submission": false,
+  "counts": {
+    "total": 10,
+    "eligible": 1,
+    "proposed": 0,
+    "skipped": 9,
+    "review_required": 0,
+    "failed": 1
+  },
+  "proposals": [
+    {
+      "gmail_message_id": "1a1f89093315c870",
+      "thread_id": "1a1f89093315c870",
+      "sender": "\"CHRIST (Deemed to be University)\" <info122@christuniversity.in>",
+      "email_subject": "Notification: Prohibition on the Use of Smart Glasses in the University",
+      "email_date": "Fri, 20 Nov 2026 02:46:25 -0800 (PST)",
+      "category": "other",
+      "proposed_task_type": null,
+      "dry_run_status": "skipped_non_task_category",
+      "extraction": null
+    },
+    {
+      "gmail_message_id": "1a1f2533ffa8ad62",
+      "thread_id": "1a1f2533ffa8ad62",
+      "sender": "onlinecourses@nptel.iitm.ac.in",
+      "email_subject": "Thank you for learning with NPTEL!!",
+      "email_date": "Thu, 19 Nov 2026 05:41:10 +0000 (UTC)",
+      "category": "other",
+      "proposed_task_type": null,
+      "dry_run_status": "skipped_non_task_category",
+      "extraction": null
+    },
+    {
+      "gmail_message_id": "1a1f177b3bd285c9",
+      "thread_id": "1a1f177b3bd285c9",
+      "sender": "Coursera <Coursera@m.learn.coursera.org>",
+      "email_subject": "🚀 Save on Google training for ₹7,499/year",
+      "email_date": "Thu, 19 Nov 2026 01:41:53 +0000",
+      "category": "other",
+      "proposed_task_type": null,
+      "dry_run_status": "skipped_non_task_category",
+      "extraction": null
+    },
+    {
+      "gmail_message_id": "1a1f16f771564986",
+      "thread_id": "1a1f16f771564986",
+      "sender": "Dribbble <no-reply@n.dribbble.com>",
+      "email_subject": "🛍️ Beyond the First Purchase: Building Brands That Last.",
+      "email_date": "Thu, 19 Nov 2026 01:32:55 +0000",
+      "category": "other",
+      "proposed_task_type": null,
+      "dry_run_status": "skipped_non_task_category",
+      "extraction": null
+    },
+    {
+      "gmail_message_id": "1a1efc3a7c6c7458",
+      "thread_id": "1a1efc3a7c6c7458",
+      "sender": "Kaggle <no-reply@kaggle.com>",
+      "email_subject": "Competition Launch: Santa 2026 - The Elf Calculator",
+      "email_date": "Wed, 18 Nov 2026 09:45:38 -0800",
+      "category": "academic_opportunity",
+      "proposed_task_type": null,
+      "dry_run_status": "skipped_non_task_category",
+      "extraction": null
+    },
+    {
+      "gmail_message_id": "1a1ee059d7856665",
+      "thread_id": "1a1ee059d7856665",
+      "sender": "\"CHRIST (Deemed to be University)\" <info11@christuniversity.in>",
+      "email_subject": "Times Higher Education (THE) Interdisciplinary Science Rankings 2027",
+      "email_date": "Wed, 18 Nov 2026 01:38:26 -0800 (PST)",
+      "category": "other",
+      "proposed_task_type": null,
+      "dry_run_status": "skipped_non_task_category",
+      "extraction": null
+    },
+    {
+      "gmail_message_id": "1a1e938ff70cf8a4",
+      "thread_id": "1a1e938ff70cf8a4",
+      "sender": "\"CHRIST (Deemed to be University)\" <onlineotp10@christuniversity.in>",
+      "email_subject": "QS World University Rankings: Sustainability 2027",
+      "email_date": "Tue, 17 Nov 2026 03:16:27 -0800 (PST)",
+      "category": "other",
+      "proposed_task_type": null,
+      "dry_run_status": "skipped_non_task_category",
+      "extraction": null
+    },
+    {
+      "gmail_message_id": "1a1e4dd2b7fbc910",
+      "thread_id": "1a1e4dd2b7fbc910",
+      "sender": "Coursera <Coursera@m.learn.coursera.org>",
+      "email_subject": "Ready: YUVA AI for ALL",
+      "email_date": "Mon, 16 Nov 2026 14:57:41 +0000",
+      "category": "course_update",
+      "proposed_task_type": null,
+      "dry_run_status": "skipped_non_task_category",
+      "extraction": null
+    },
+    {
+      "gmail_message_id": "1a1e26c9d0c3fc97",
+      "thread_id": "1a1e26c9d0c3fc97",
+      "sender": "ChatGPT <noreply@email.openai.com>",
+      "email_subject": "4 new image styles to try",
+      "email_date": "Mon, 16 Nov 2026 03:35:30 +0000 (UTC)",
+      "category": "promotional",
+      "proposed_task_type": null,
+      "dry_run_status": "skipped_non_task_category",
+      "extraction": null
+    },
+    {
+      "gmail_message_id": "1a1db6da60cd8f35",
+      "thread_id": "1a1db6da60cd8f35",
+      "sender": "NPTEL <nptelexam@nptel.iitm.ac.in>",
+      "email_subject": "Your NPTEL exam results are out",
+      "email_date": "Sat, 14 Nov 2026 18:59:17 +0000 (UTC)",
+      "category": "assessment",
+      "proposed_task_type": "exam",
+      "dry_run_status": "extraction_failed",
+      "extraction": null,
+      "error": "Model did not return valid JSON"
+    }
+  ]
+}

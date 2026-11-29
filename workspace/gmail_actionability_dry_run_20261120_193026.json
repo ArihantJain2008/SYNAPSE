@@ -1,0 +1,97 @@
+{
+  "timestamp": "2026-11-20T19:30:26.484254",
+  "mode": "read_only_dry_run",
+  "messages_examined": 10,
+  "action_counts": {
+    "NO_ACTION": 8,
+    "NEEDS_REVIEW": 2
+  },
+  "results": [
+    {
+      "subject": "Notification: Prohibition on the Use of Smart Glasses in the University",
+      "category": "other",
+      "action": "NO_ACTION",
+      "reason": "Category is outside the actionability review scope.",
+      "confidence": "low",
+      "proposal": null
+    },
+    {
+      "subject": "Thank you for learning with NPTEL!!",
+      "category": "other",
+      "action": "NO_ACTION",
+      "reason": "Category is outside the actionability review scope.",
+      "confidence": "low",
+      "proposal": null
+    },
+    {
+      "subject": "🚀 Save on Google training for ₹7,499/year",
+      "category": "other",
+      "action": "NO_ACTION",
+      "reason": "Category is outside the actionability review scope.",
+      "confidence": "low",
+      "proposal": null
+    },
+    {
+      "subject": "🛍️ Beyond the First Purchase: Building Brands That Last.",
+      "category": "other",
+      "action": "NO_ACTION",
+      "reason": "Category is outside the actionability review scope.",
+      "confidence": "low",
+      "proposal": null
+    },
+    {
+      "subject": "Competition Launch: Santa 2026 - The Elf Calculator",
+      "category": "academic_opportunity",
+      "action": "NEEDS_REVIEW",
+      "reason": "Email processing service marked this message for review.",
+      "confidence": "high",
+      "proposal": null
+    },
+    {
+      "subject": "Times Higher Education (THE) Interdisciplinary Science Rankings 2027",
+      "category": "other",
+      "action": "NO_ACTION",
+      "reason": "Category is outside the actionability review scope.",
+      "confidence": "low",
+      "proposal": null
+    },
+    {
+      "subject": "QS World University Rankings: Sustainability 2027",
+      "category": "other",
+      "action": "NO_ACTION",
+      "reason": "Category is outside the actionability review scope.",
+      "confidence": "low",
+      "proposal": null
+    },
+    {
+      "subject": "Ready: YUVA AI for ALL",
+      "category": "course_update",
+      "action": "NEEDS_REVIEW",
+      "reason": "Academic announcement/update needs semantic review.",
+      "confidence": "low",
+      "proposal": null
+    },
+    {
+      "subject": "4 new image styles to try",
+      "category": "promotional",
+      "action": "NO_ACTION",
+      "reason": "Category is outside the actionability review scope.",
+      "confidence": "low",
+      "proposal": null
+    },
+    {
+      "subject": "Your NPTEL exam results are out",
+      "category": "other",
+      "action": "NO_ACTION",
+      "reason": "Category is outside the actionability review scope.",
+      "confidence": "low",
+      "proposal": null
+    }
+  ],
+  "safety": {
+    "tasks_created": 0,
+    "task_statuses_modified": 0,
+    "gmail_modified": 0,
+    "email_bodies_saved": 0
+  }
+}

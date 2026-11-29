@@ -1,0 +1,73 @@
+{
+  "created": 0,
+  "proposed": 0,
+  "duplicates": 0,
+  "skipped": 10,
+  "review_required": 0,
+  "failed": 0,
+  "messages": [
+    {
+      "message_id": "1a1f89093315c870",
+      "subject": "Notification: Prohibition on the Use of Smart Glasses in the University",
+      "category": "other",
+      "status": "skipped_non_task_category"
+    },
+    {
+      "message_id": "1a1f2533ffa8ad62",
+      "subject": "Thank you for learning with NPTEL!!",
+      "category": "other",
+      "status": "skipped_non_task_category"
+    },
+    {
+      "message_id": "1a1f177b3bd285c9",
+      "subject": "🚀 Save on Google training for ₹7,499/year",
+      "category": "other",
+      "status": "skipped_non_task_category"
+    },
+    {
+      "message_id": "1a1f16f771564986",
+      "subject": "🛍️ Beyond the First Purchase: Building Brands That Last.",
+      "category": "other",
+      "status": "skipped_non_task_category"
+    },
+    {
+      "message_id": "1a1efc3a7c6c7458",
+      "subject": "Competition Launch: Santa 2026 - The Elf Calculator",
+      "category": "academic_opportunity",
+      "status": "skipped_non_task_category"
+    },
+    {
+      "message_id": "1a1ee059d7856665",
+      "subject": "Times Higher Education (THE) Interdisciplinary Science Rankings 2027",
+      "category": "other",
+      "status": "skipped_non_task_category"
+    },
+    {
+      "message_id": "1a1e938ff70cf8a4",
+      "subject": "QS World University Rankings: Sustainability 2027",
+      "category": "other",
+      "status": "skipped_non_task_category"
+    },
+    {
+      "message_id": "1a1e4dd2b7fbc910",
+      "subject": "Ready: YUVA AI for ALL",
+      "category": "course_update",
+      "status": "skipped_non_task_category"
+    },
+    {
+      "message_id": "1a1e26c9d0c3fc97",
+      "subject": "4 new image styles to try",
+      "category": "promotional",
+      "status": "skipped_non_task_category"
+    },
+    {
+      "message_id": "1a1db6da60cd8f35",
+      "subject": "Your NPTEL exam results are out",
+      "category": "other",
+      "status": "skipped_non_task_category"
+    }
+  ],
+  "total_messages": 10,
+  "generated_at": "2026-11-20T19:29:10.027111+05:30",
+  "mode": "read_only_dry_run"
+}

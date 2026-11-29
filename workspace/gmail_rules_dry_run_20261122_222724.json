@@ -1,0 +1,120 @@
+{
+  "timestamp": "2026-11-22T22:27:24.291147",
+  "mode": "read_only_rule_based_dry_run",
+  "classifier": "EmailActionabilityRules",
+  "messages_examined": 10,
+  "action_counts": {
+    "NO_ACTION": 5,
+    "NEEDS_REVIEW": 4,
+    "OPPORTUNITY": 1
+  },
+  "results": [
+    {
+      "subject": "4 new image styles to try",
+      "category": "promotional",
+      "action": "NO_ACTION",
+      "reason": "Likely promotional content without a clear academic action.",
+      "confidence": "high",
+      "matched_rule": "promotion",
+      "date_hint": null,
+      "body_status": "skipped_promotional"
+    },
+    {
+      "subject": "Vibe code shareable apps and showcase your skills",
+      "category": "other",
+      "action": "NO_ACTION",
+      "reason": "No clear actionability signal detected.",
+      "confidence": "low",
+      "matched_rule": "no_action_signal",
+      "date_hint": null,
+      "body_status": "skipped_uncategorized"
+    },
+    {
+      "subject": "Christ Post Edition 14",
+      "category": "other",
+      "action": "NEEDS_REVIEW",
+      "reason": "Academic-related message without a sufficiently clear action.",
+      "confidence": "low",
+      "matched_rule": "academic_ambiguous",
+      "date_hint": null,
+      "body_status": "skipped_uncategorized"
+    },
+    {
+      "subject": "Notification: Prohibition on the Use of Smart Glasses in the University",
+      "category": "other",
+      "action": "NEEDS_REVIEW",
+      "reason": "Academic-related message without a sufficiently clear action.",
+      "confidence": "low",
+      "matched_rule": "academic_ambiguous",
+      "date_hint": null,
+      "body_status": "skipped_uncategorized"
+    },
+    {
+      "subject": "Thank you for learning with NPTEL!!",
+      "category": "other",
+      "action": "NEEDS_REVIEW",
+      "reason": "Academic-related message without a sufficiently clear action.",
+      "confidence": "low",
+      "matched_rule": "academic_ambiguous",
+      "date_hint": null,
+      "body_status": "skipped_uncategorized"
+    },
+    {
+      "subject": "🚀 Save on Google training for ₹7,499/year",
+      "category": "other",
+      "action": "NO_ACTION",
+      "reason": "Likely promotional content without a clear academic action.",
+      "confidence": "high",
+      "matched_rule": "promotion",
+      "date_hint": null,
+      "body_status": "skipped_uncategorized"
+    },
+    {
+      "subject": "🛍️ Beyond the First Purchase: Building Brands That Last.",
+      "category": "other",
+      "action": "NO_ACTION",
+      "reason": "No clear actionability signal detected.",
+      "confidence": "low",
+      "matched_rule": "no_action_signal",
+      "date_hint": null,
+      "body_status": "skipped_uncategorized"
+    },
+    {
+      "subject": "Competition Launch: Santa 2026 - The Elf Calculator",
+      "category": "academic_opportunity",
+      "action": "OPPORTUNITY",
+      "reason": "Potential voluntary opportunity. Verify eligibility and details.",
+      "confidence": "high",
+      "matched_rule": "opportunity_keywords",
+      "date_hint": "January 21, 2027",
+      "body_status": "retrieved"
+    },
+    {
+      "subject": "Times Higher Education (THE) Interdisciplinary Science Rankings 2027",
+      "category": "other",
+      "action": "NO_ACTION",
+      "reason": "No clear actionability signal detected.",
+      "confidence": "low",
+      "matched_rule": "no_action_signal",
+      "date_hint": null,
+      "body_status": "skipped_uncategorized"
+    },
+    {
+      "subject": "QS World University Rankings: Sustainability 2027",
+      "category": "other",
+      "action": "NEEDS_REVIEW",
+      "reason": "Academic-related message without a sufficiently clear action.",
+      "confidence": "low",
+      "matched_rule": "academic_ambiguous",
+      "date_hint": null,
+      "body_status": "skipped_uncategorized"
+    }
+  ],
+  "safety": {
+    "tasks_created": 0,
+    "task_statuses_modified": 0,
+    "gmail_modified": 0,
+    "email_bodies_saved": 0,
+    "model_inference": 0
+  }
+}

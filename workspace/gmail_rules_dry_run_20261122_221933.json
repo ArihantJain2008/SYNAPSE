@@ -1,0 +1,108 @@
+{
+  "timestamp": "2026-11-22T22:19:33.035962",
+  "mode": "read_only_rule_based_dry_run",
+  "classifier": "EmailActionabilityRules",
+  "messages_examined": 10,
+  "action_counts": {
+    "NEEDS_REVIEW": 10
+  },
+  "results": [
+    {
+      "subject": "4 new image styles to try",
+      "category": "promotional",
+      "action": "NEEDS_REVIEW",
+      "reason": "No email body available; classification based on subject alone is unsafe.",
+      "confidence": "low",
+      "matched_rule": "missing_body",
+      "date_hint": null
+    },
+    {
+      "subject": "Vibe code shareable apps and showcase your skills",
+      "category": "other",
+      "action": "NEEDS_REVIEW",
+      "reason": "Email processing service flagged this message for review.",
+      "confidence": "high",
+      "matched_rule": "processing_review_required",
+      "date_hint": null
+    },
+    {
+      "subject": "Christ Post Edition 14",
+      "category": "other",
+      "action": "NEEDS_REVIEW",
+      "reason": "Email processing service flagged this message for review.",
+      "confidence": "high",
+      "matched_rule": "processing_review_required",
+      "date_hint": null
+    },
+    {
+      "subject": "Notification: Prohibition on the Use of Smart Glasses in the University",
+      "category": "other",
+      "action": "NEEDS_REVIEW",
+      "reason": "Email processing service flagged this message for review.",
+      "confidence": "high",
+      "matched_rule": "processing_review_required",
+      "date_hint": null
+    },
+    {
+      "subject": "Thank you for learning with NPTEL!!",
+      "category": "other",
+      "action": "NEEDS_REVIEW",
+      "reason": "Email processing service flagged this message for review.",
+      "confidence": "high",
+      "matched_rule": "processing_review_required",
+      "date_hint": null
+    },
+    {
+      "subject": "🚀 Save on Google training for ₹7,499/year",
+      "category": "other",
+      "action": "NEEDS_REVIEW",
+      "reason": "Email processing service flagged this message for review.",
+      "confidence": "high",
+      "matched_rule": "processing_review_required",
+      "date_hint": null
+    },
+    {
+      "subject": "🛍️ Beyond the First Purchase: Building Brands That Last.",
+      "category": "other",
+      "action": "NEEDS_REVIEW",
+      "reason": "Email processing service flagged this message for review.",
+      "confidence": "high",
+      "matched_rule": "processing_review_required",
+      "date_hint": null
+    },
+    {
+      "subject": "Competition Launch: Santa 2026 - The Elf Calculator",
+      "category": "academic_opportunity",
+      "action": "NEEDS_REVIEW",
+      "reason": "Email processing service flagged this message for review.",
+      "confidence": "high",
+      "matched_rule": "processing_review_required",
+      "date_hint": null
+    },
+    {
+      "subject": "Times Higher Education (THE) Interdisciplinary Science Rankings 2027",
+      "category": "other",
+      "action": "NEEDS_REVIEW",
+      "reason": "Email processing service flagged this message for review.",
+      "confidence": "high",
+      "matched_rule": "processing_review_required",
+      "date_hint": null
+    },
+    {
+      "subject": "QS World University Rankings: Sustainability 2027",
+      "category": "other",
+      "action": "NEEDS_REVIEW",
+      "reason": "Email processing service flagged this message for review.",
+      "confidence": "high",
+      "matched_rule": "processing_review_required",
+      "date_hint": null
+    }
+  ],
+  "safety": {
+    "tasks_created": 0,
+    "task_statuses_modified": 0,
+    "gmail_modified": 0,
+    "email_bodies_saved": 0,
+    "model_inference": 0
+  }
+}

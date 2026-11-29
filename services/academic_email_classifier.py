@@ -16,7 +16,10 @@ RULES = {
             "exam results", "mid semester", "end semester",
             "internal assessment", "class test", "quiz", "cia",
             "mse", "viva voce", "test timetable", "results are out",
-            "result declared", "marks published"
+            "result declared", "marks published", "midterm exam",
+            "mid-term exam", "midterm", "mid-term",
+            "scheduled exam", "scheduled examination",
+            "upcoming exam", "upcoming examination"
         ),
         "weak": ("assessment", "marks", "evaluation", "question paper",
                  "nptel results")
@@ -111,6 +114,26 @@ def classify_message(message):
     sender = _normalize(message.get("sender", ""))
     subject = _normalize(message.get("subject", ""))
     text = f"{sender} {subject}"
+
+    # Completed result notifications are not upcoming assessments or tasks.
+    result_patterns = (
+        r"\b(?:exam|examination|nptel)?\s*results?\s+"
+        r"(?:are\s+out|have\s+been\s+(?:declared|published|released)|"
+        r"(?:was|were)\s+(?:declared|published|released)|"
+        r"(?:declared|published|released|available))\b",
+        r"\b(?:marks|scores|grades)\s+"
+        r"(?:have\s+been\s+)?(?:published|declared|released|announced)\b",
+        r"\b(?:result|results)\s+"
+        r"(?:declaration|announcement|published|declared)\b",
+    )
+
+    if any(re.search(pattern, subject) for pattern in result_patterns):
+        return {
+            "category": "other",
+            "confidence": 0.95,
+            "matched_terms": ["completed_result_notification"],
+            "requires_body": False
+        }
 
     scores = {}
     matched = {}

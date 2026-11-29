@@ -43,6 +43,35 @@ TEST_CASES = [
         {"sender": "someone@example.com",
          "subject": "Weekend photography"},
         "other"
+    ),
+
+    # Completed result notifications must not become upcoming assessments.
+    (
+        {"sender": "nptel@example.com",
+         "subject": "Your NPTEL exam results are out"},
+        "other"
+    ),
+    (
+        {"sender": "examcell@example.com",
+         "subject": "Exam results have been declared"},
+        "other"
+    ),
+    (
+        {"sender": "college@example.com",
+         "subject": "Your marks have been published"},
+        "other"
+    ),
+
+    # Genuine upcoming exams must still be detected.
+    (
+        {"sender": "examcell@example.com",
+         "subject": "Your Java midterm exam is scheduled for 25 November"},
+        "assessment"
+    ),
+    (
+        {"sender": "examcell@example.com",
+         "subject": "Upcoming examination schedule"},
+        "assessment"
     )
 ]
 
